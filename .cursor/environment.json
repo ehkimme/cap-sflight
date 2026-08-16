@@ -1,6 +1,6 @@
 {
   "name": "CAP SFLIGHT",
-  "install": "npm ci && npm config set prefix \"$HOME/.npm-global\" && npm install -g @sap/cds-dk@^4 && (cd app/travel_processor && npm ci)",
+  "install": "npm ci && npm install -g @sap/cds-dk@^4 --prefix \"$HOME/.npm-global\" && (cd app/travel_processor && npm ci)",
   "terminals": [
     {
       "name": "cds watch",
