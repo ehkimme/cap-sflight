@@ -1,0 +1,14 @@
+{
+  "name": "CAP SFLIGHT",
+  "install": "npm ci && npm config set prefix \"$HOME/.npm-global\" && npm install -g @sap/cds-dk@^4 && (cd app/travel_processor && npm ci)",
+  "terminals": [
+    {
+      "name": "cds watch",
+      "command": "export PATH=\"$HOME/.npm-global/bin:$PATH\"; cds watch",
+      "description": "CAP server with hot reload. OData service at http://localhost:4004/processor and the Fiori elements app at http://localhost:4004/travel_processor/webapp/index.html"
+    }
+  ],
+  "ports": [
+    { "name": "cds server", "port": 4004 }
+  ]
+}
